@@ -15,3 +15,5 @@ Google Drive: https://drive.google.com/drive/folders/1LIXnxXAolZNGB_hX7YbFSHHLAU
 
  From above link download file: it will have folder as : segpc_detr_output
  just keep it in your gdrive and run the code.
+
+Please use GPU T4 minimum at runtime. Else processing will be slow.
